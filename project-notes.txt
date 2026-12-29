@@ -1,2 +1,4 @@
 I am learning Git for DevOps
 I am practising git branches
+I am learning how git tracks changes
+Today I learned how git diff works
